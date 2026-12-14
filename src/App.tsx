@@ -108,7 +108,7 @@ export default function App() {
                 onClick={() => setView('audiencias')}
               />
               <TabButton
-                label="Produtividade"
+                label="Indicadores"
                 active={section === 'produtividade'}
                 onClick={() => setView('produtividade')}
               />

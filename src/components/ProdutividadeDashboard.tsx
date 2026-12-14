@@ -85,7 +85,7 @@ export default function ProdutividadeDashboard() {
       {/* Title + actions */}
       <div className="flex flex-wrap items-end justify-between gap-4 mb-6">
         <div>
-          <h1 className="text-xl font-bold text-gray-800 mb-1">Produtividade</h1>
+          <h1 className="text-xl font-bold text-gray-800 mb-1">Indicadores</h1>
           <p className="text-sm text-gray-500">
             Indicadores do setor, direto da planilha
             {updatedText && <> · {updatedText} · atualiza sozinho</>}
